@@ -11,7 +11,7 @@ class MyProfileApp extends StatelessWidget {
       title: 'My Profile App',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        primarySwatch: Colors.teal,
+        primarySwatch: Colors.purple,//changed from colour.teal
         fontFamily: 'Roboto',
       ),
       home: WelcomeScreen(),
@@ -33,7 +33,7 @@ class WelcomeScreen extends StatelessWidget {
       body: Container(
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            colors: [Colors.teal.shade200, Colors.teal.shade800],
+            colors: [Colors.purple.shade200, Colors.purple.shade800],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),
@@ -58,7 +58,7 @@ class WelcomeScreen extends StatelessWidget {
                 child: const Text('View Profile'),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Colors.white,
-                  foregroundColor: Colors.teal,
+                  foregroundColor: Colors.purple,
                   padding: EdgeInsets.symmetric(horizontal: 30, vertical: 15),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(30),
